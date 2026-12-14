@@ -122,8 +122,7 @@
 1. Создать новый ноутбук Kaggle и загрузить `nootebook_lab1.ipynb`.
 2. В настройках выбрать **Accelerator → GPU (T4 / P100)** и включить **Internet → On** (нужен для `pip install pytorch_optimizer`).
 3. Через **Add Input** добавить датасет [`jessicali9530/stanford-dogs-dataset`](https://www.kaggle.com/datasets/jessicali9530/stanford-dogs-dataset).
-4. Через **Add Input** добавить свой датасет с папкой `dogs_lab`, внутри которой лежат `split.csv`, `classes.csv` и `runs/cifar_pretrain/best.pt` (веса DenseNet-40, предобученной на CIFAR-100).
-5. Выполнить ячейки ноутбука по порядку.
+4. Выполнить ячейки ноутбука по порядку.
 
 Если `split.csv` и `classes.csv` не найдены, ноутбук сам построит разбиение 70/15/15 с `random_state=42`. Если для эксперимента уже есть `last.pt`, обучение продолжится с последней сохранённой эпохи.
 
