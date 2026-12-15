@@ -1,0 +1,13 @@
+# Прямые зависимости проекта; транзитивные пакеты устанавливаются автоматически.
+# Для NVIDIA GPU сначала установите PyTorch + torchvision нужной сборки CUDA
+# (https://pytorch.org/get-started/locally/), затем: pip install -r requirements.txt
+# Точная версия зафиксирована только для PyTorch (так в ноутбуке: 2.11.0).
+torch==2.11.0
+torchvision
+numpy
+pandas
+pillow
+scikit-learn
+matplotlib
+pytorch-optimizer
+tqdm
